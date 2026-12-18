@@ -21,8 +21,8 @@ catalog:
   vite-plus: 1.11.0
 
 minimumReleaseAgeExclude:
-  - '@vue/language-core@3.4.2'
-  - vue-tsc@3.4.2
+  - '@vue/language-core@3.4.2 || 3.4.3'
+  - vue-tsc@3.4.2 || 3.4.3
   - '@tsrs/darwin-arm64@7.1.0-rc.5'
   - '@tsrs/darwin-x64@7.1.0-rc.5'
   - '@tsrs/linux-arm64-gnu@7.1.0-rc.5'
@@ -42,3 +42,8 @@ minimumReleaseAgeExclude:
   - '@voidzero-dev/vite-plus-win32-x64-msvc@1.11.0'
   - tsrs@7.1.0-rc.5
   - vite-plus@1.11.0
+  - '@volar/language-core@2.4.34'
+  - '@volar/language-service@2.4.34'
+  - '@volar/source-map@2.4.34'
+  - '@volar/typescript@2.4.34'
+  - vue-router@5.7.5
